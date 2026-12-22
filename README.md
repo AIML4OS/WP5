@@ -42,6 +42,7 @@ outputs/
   practitioner-guide/          "What do I need to do?" (bottom-up sketch)
   derived/                     AI-assisted documents for other audiences, with provenance
 docs/guides/                   how-to guides (start here)
+docs/meetings/                 notes from task group meetings that nodes refer to
 tools/wp5.py                   validate, build reports, wiki and AI exports
 AGENTS.md                      rules for AI assistants (CLAUDE.md points here)
 ```

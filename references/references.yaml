@@ -1,9 +1,10 @@
 # Sources that framework nodes may cite in their `sources:` field.
 #
-# Two kinds of entries:
+# Three kinds of entries:
 #   type: wp5-draft   - internal WP5 working documents (the material the
 #                       framework text is taken from)
 #   type: literature  - published external sources
+#   type: wp5-meeting - task group meetings, with notes in docs/meetings/
 #
 # Add an entry here before citing it in a node. The validator rejects
 # `sources:` refs that are not listed here.
@@ -22,6 +23,13 @@ references:
     author: "Engdahl, J. & Malmros, J. (Statistics Sweden)"
     date: 2026
     note: "Paper from the implementation perspective (Task 5.3)."
+
+  - key: wp53-meeting-2026-12-21
+    type: wp5-meeting
+    title: "Task 5.3 meeting, 2026-12-21"
+    author: "AIML4OS WP 5.3"
+    date: 2026-12-21
+    note: "Notes in docs/meetings/2026-12-21-task-5.3.md. Locators are times in the (partial) recording, which is not published."
 
   - key: wp51-quality-guidelines-working
     type: wp5-draft

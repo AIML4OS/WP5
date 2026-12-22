@@ -76,4 +76,6 @@ Model registries support traceability by storing information about model version
 
 ## Adding a source
 
-Add an entry to `references/references.yaml` with a short `key`, `type` (`wp5-draft` or `literature`), `title` and what else you know (author, date, url). Write `(to be completed)` rather than guessing.
+Add an entry to `references/references.yaml` with a short `key`, `type` (`wp5-draft`, `literature` or `wp5-meeting`), `title` and what else you know (author, date, url). Write `(to be completed)` rather than guessing.
+
+To use a task group meeting as a source, put short notes in `docs/meetings/<date>-<task>.md` and add an entry with `type: wp5-meeting`. Text based on a discussion goes in a PROPOSED block until the task group has confirmed it.
